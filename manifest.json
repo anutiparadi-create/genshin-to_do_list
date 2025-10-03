@@ -1,0 +1,15 @@
+{
+  "name": "Genshin To-Do",
+  "short_name": "GenshinTasks",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#1b1f3b",
+  "theme_color": "#3a2a6d",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
